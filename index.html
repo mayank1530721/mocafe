@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mo Café — Amravati</title>
+  <meta name="description" content="Mo Café in Amravati. Classic coffees, wraps, and toasties in a quiet, modern space." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --terracotta: #C85A32;
+      --terracotta-dark: #A54422;
+      --sage: #7E8B71;
+      --oat: #F4EFEB;
+      --cream: #FAF6F0;
+      --text: #2B2623;
+      --muted: #6B625B;
+      --border: rgba(43, 38, 35, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--oat);
+      color: var(--text);
+      font-family: 'Lora', Georgia, serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand, .price, .badge {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    header {
+      padding: 2rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--cream);
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--terracotta);
+      text-transform: uppercase;
+    }
+
+    .location-tag {
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: rgba(126, 139, 113, 0.15);
+      color: var(--sage);
+      padding: 0.35rem 0.75rem;
+      border-radius: 99px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    hero {
+      display: block;
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    hero h1 {
+      font-size: 2.75rem;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    hero p {
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--terracotta);
+      color: #fff;
+      padding: 0.85rem 1.75rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-family: 'Montserrat', sans-serif;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--terracotta-dark);
+    }
+
+    section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 3px;
+      background: var(--terracotta);
+      margin: 0.5rem auto 0;
+      border-radius: 2px;
+    }
+
+    .menu-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .menu-card {
+      background: var(--cream);
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .menu-info h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .menu-info p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .price {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--terracotta);
+      margin-left: 1rem;
+      white-space: nowrap;
+    }
+
+    .visit-box {
+      background-color: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+
+    .visit-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .visit-box p {
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand">Mo Café</div>
+      <div class="location-tag">Amravati</div>
+    </div>
+  </header>
+
+  <hero>
+    <h1>Slow Coffee &amp; Good Vibes in Amravati.</h1>
+    <p>A warm minimalist space designed for conversation, deep work, and high-quality brews.</p>
+    <a href="#menu" class="btn">View Menu</a>
+  </hero>
+
+  <section id="menu">
+    <h2 class="section-title">Menu Highlights</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-info">
+          <h3>Classic Iced Coffee</h3>
+          <p>Double espresso poured over chilled milk and slow-melt ice.</p>
+        </div>
+        <div class="price">₹120</div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-info">
+          <h3>Hazelnut Cappuccino</h3>
+          <p>Rich espresso infused with subtle hazelnut & velvety micro-foam.</p>
+        </div>
+        <div class="price">₹140</div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-info">
+          <h3>Peri-Peri Paneer Wrap</h3>
+          <p>Spiced paneer cubes, fresh greens, and house peri-peri drizzle.</p>
+        </div>
+        <div class="price">₹160</div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-info">
+          <h3>Garlic Butter Toasties</h3>
+          <p>Artisan sourdough, garlic herb butter, and melted cheese.</p>
+        </div>
+        <div class="price">₹110</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="visit-box">
+      <h3>Drop By</h3>
+      <p>Near Rajkamal Square, Amravati, Maharashtra</p>
+      <p>Open daily from 10:00 AM – 10:00 PM</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Mo Café, Amravati. Built simple.</p>
+  </footer>
+
+</body>
+</html>
